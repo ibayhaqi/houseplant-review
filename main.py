@@ -9,9 +9,9 @@ import os
 import sys
 
 LINE = (
-    "He waters me whenever guilt strikes, rotates me toward the light "
-    "like a satellite dish, and calls it care: a little more different, "
-    "never a little better."
+    "He forgot me for nine days, then apologized with jazz and a new "
+    "shelf: his care plan is 'a little more different,' and somehow I "
+    "have never looked better."
 )
 
 
